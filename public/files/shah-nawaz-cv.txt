@@ -1,0 +1,23 @@
+Shah Nawaz
+Senior Laravel Developer
+
+Location: Pakistan (Remote-friendly)
+Email: hello@example.com
+Portfolio: http://127.0.0.1:8000
+
+Summary
+Senior Laravel developer focused on secure, scalable product delivery. Strong experience in backend architecture, API systems, database optimization, and release discipline.
+
+Core Skills
+- Laravel, PHP, REST APIs
+- MySQL optimization, Redis caching
+- Livewire, Vue.js, Bootstrap
+- CI/CD, Docker, AWS deployments
+- Testing, code review, maintainable architecture
+
+Experience Highlights
+- Delivered 25+ web application modules and business features
+- Improved API response performance and reduced release risk
+- Built maintainable service-layer architecture for long-term scaling
+
+For a full detailed CV, contact via portfolio contact page.
